@@ -195,7 +195,7 @@ with st.form("promotion_prediction_form"):
             key=f"text_{col}",
         )
 
-    submitted = st.form_submit_button("Predict Promotion", type="primary", use_container_width=True)
+    submitted = st.form_submit_button("Predict Promotion", type="primary", width=True)
 
 if submitted:
     if not any(str(text_values.get(col, "")).strip() for col in TEXT_COLS):
