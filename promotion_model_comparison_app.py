@@ -33,6 +33,11 @@ st.write(
     "reported by the three training scripts."
 )
 
+st.info(
+    "Catboost performs best on accuracy, precision, F1-Score, ROC_AUC "
+    "but Random Forect perform best on Recall"
+)
+
 
 # ============================================================
 # 2. MODEL METRICS
